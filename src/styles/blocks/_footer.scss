@@ -1,17 +1,21 @@
 .footer {
-  background-image: url(../images/footer/footer-desktop-bg.png);
-  height: 100vh;
+  background-image: url(../images/footer/footer-mobile-bg.webp);
+  height: 200px;
   background-size: cover;
   background-repeat: no-repeat;
   background-position: 60%;
-  background-attachment: fixed;
-  z-index: -1;
 
   @include on-tablet {
     background-position: center;
+    height: 480px;
+    background-attachment: fixed;
+    z-index: -1;
+    background-image: url(../images/footer/footer-tablet-bg.webp);
   }
 
   @include on-desktop {
     background-position: center;
+    height: 555px;
+    background-image: url(../images/footer/footer-desktop-bg.webp);
   }
 }
